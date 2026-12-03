@@ -96,3 +96,4 @@ body.assembly-expanded { overflow: hidden; }
 .print-download-button:hover { background: #295c70; }
 .print-download-button svg { width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
 .print-download > span { color: var(--muted); font-size: .85rem; }
+.joint-sample-download { margin-top: .2rem; padding: .2rem 0; color: var(--ink); font-size: .94rem; text-decoration: underline; text-underline-offset: .18em; }
